@@ -1,0 +1,59 @@
+:root {
+    /* Brand */
+    --accent: #8B7CFF;
+    --accent-secondary: #5D8BFF;
+
+    /* Geometry */
+    --golden-ratio: 1.618;
+    --radius-small: 10px;
+    --radius-medium: 18px;
+    --radius-large: 28px;
+
+    /* Typography */
+    --font-main: Inter, "Segoe UI", Arial, sans-serif;
+
+    /* Motion */
+    --transition: 250ms ease;
+}
+
+/* DARK THEME */
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg: #0B1120;
+    --surface: #131D30;
+    --surface-soft: #1A2740;
+
+    --text: #F5F6FF;
+    --text-secondary: #A1AEC4;
+    --text-muted: #71809B;
+
+    --border: rgba(255,255,255,0.09);
+
+    --glow-one: rgba(104, 91, 255, 0.19);
+    --glow-two: rgba(45, 133, 255, 0.13);
+
+    --button-text: #FFFFFF;
+    --grid-color: rgba(255,255,255,0.035);
+}
+
+/* LIGHT THEME */
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --bg: #F7F8FC;
+    --surface: #FFFFFF;
+    --surface-soft: #EEF0FA;
+
+    --text: #172033;
+    --text-secondary: #58657C;
+    --text-muted: #8792A5;
+
+    --border: rgba(25,40,70,0.10);
+
+    --glow-one: rgba(126, 105, 255, 0.12);
+    --glow-two: rgba(45, 133, 255, 0.09);
+
+    --button-text: #FFFFFF;
+    --grid-color: rgba(30,50,90,0.035);
+}
