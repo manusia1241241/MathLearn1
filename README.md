@@ -1,2 +1,0 @@
-# MathLearn1
-LearnMath
