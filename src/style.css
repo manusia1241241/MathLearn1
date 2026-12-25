@@ -1,0 +1,58 @@
+@import "./styles/tokens.css";
+@import "./styles/splash.css";
+
+/* GLOBAL RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    min-height: 100%;
+    background: var(--bg);
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+
+    background: var(--bg);
+    color: var(--text);
+
+    font-family: var(--font-main);
+}
+
+button {
+    font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.initial-loading {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--bg);
+    color: var(--text);
+}
+
+.initial-loading span {
+    color: var(--accent);
+    font-size: 65px;
+    font-weight: 800;
+}
+
+.initial-loading p {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
